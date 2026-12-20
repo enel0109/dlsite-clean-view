@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "DLsite Clean View",
+  "version": "1.0",
+  "description": "DLsiteの作品一覧を手元でサッと隠したり戻したりできる拡張機能",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.dlsite.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
