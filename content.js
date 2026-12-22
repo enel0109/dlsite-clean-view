@@ -64,7 +64,7 @@ function applyAll() {
         const box = document.createElement("div");
         box.className = "dcv-actions";
         box.style.cssText =
-          "position:absolute;top:4px;right:4px;z-index:9999;display:flex;gap:4px;";
+          "position:absolute;top:4px;right:4px;z-index:2;display:flex;gap:4px;";
 
         const btnWork = document.createElement("button");
         btnWork.style.cssText =
